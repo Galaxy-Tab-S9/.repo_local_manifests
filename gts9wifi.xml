@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <project path="device/samsung/sm8550-common" name="Galaxy-Tab-S9/android_device_samsung_sm8550-common" remote="github" />
+    <project path="device/samsung/gts9wifi" name="Galaxy-Tab-S9/android_device_samsung_gts9wifi" remote="github" />
+    <project path="kernel/samsung/sm8550" name="Galaxy-Tab-S9/android_kernel_samsung_sm8550" remote="github" />
+    <project path="kernel/samsung/sm8550-modules" name="Galaxy-Tab-S9/android_kernel_samsung_sm8550-modules" remote="github" />
+    <project path="kernel/samsung/sm8550-devicetrees" name="Galaxy-Tab-S9/android_kernel_samsung_sm8550-devicetrees" remote="github" />
+    <project path="vendor/samsung/sm8550-common" name="Galaxy-Tab-S9/android_vendor_samsung_sm8550-common" remote="github" />
+    <project path="vendor/samsung/gts9wifi" name="Galaxy-Tab-S9/android_vendor_samsung_gts9wifi" remote="github" />
+</manifest>
